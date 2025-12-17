@@ -1,0 +1,172 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #0a0a0a;
+  color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  height: 50vh;
+  background: url('https://images.unsplash.com/photo-1581091215362-79a9cbf6238e?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-text {
+  font-size: 4rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px #00ff90;
+  background-color: rgba(0,0,0,0.5);
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 10px;
+}
+.hero p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  text-shadow: 1px 1px 6px #00ff90;
+}
+.animate-up {
+  animation: moveUp 2s ease infinite alternate;
+}
+@keyframes moveUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-15px); }
+}
+
+/* Section Backgrounds */
+.section-bg {
+  padding: 50px 0;
+  background: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  color: white;
+  text-shadow: 1px 1px 6px #000;
+}
+
+/* Buttons */
+.btn-accent {
+  background-color: #00ff90;
+  color: #000;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.btn-accent:hover {
+  background-color: #00cc6a;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Services and Projects */
+.service-box, .project-box {
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  padding: 30px;
+  color: #00ff90;
+  font-weight: bold;
+  font-family: 'Roboto Mono', monospace;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.service-box:hover, .project-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ff90;
+}
+.project-box img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* About Us Images - Square Cards */
+#aboutGrid .card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#aboutGrid .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #00ff90;
+}
+#aboutGrid .card-img-top {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+#aboutGrid .card-body {
+  position: relative;
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ff90;
+  padding: 15px;
+  text-align: center;
+  text-shadow: 1px 1px 8px #000;
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 700;
+}
+#aboutGrid .card-title {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+#aboutGrid .card-text {
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+.delete-btn {
+  margin-top: 10px;
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.delete-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff4d4d;
+}
+
+/* Glass effect */
+.glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+}
+
+/* Forms */
+form input, form textarea {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  border-radius: 10px;
+  color: #00ff90;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+form input::placeholder, form textarea::placeholder {
+  color: #00ff90;
+}
+form button {
+  font-weight: bold;
+}
+
+/* Social Icons */
+.social-icons img {
+  margin: 0 10px;
+  width: 40px;
+  transition: transform 0.3s;
+}
+.social-icons img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 5px #00ff90);
+}
+
+/* Footer */
+footer {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
